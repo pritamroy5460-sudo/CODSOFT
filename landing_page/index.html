@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Pritam Landing Page</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">Pritam</div>
+      <nav>
+        <a href="#hero">Home</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#calculator">Calculator</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <h1>Welcome to My Internship Projects</h1>
+      <p>
+        Explore my Portfolio and Calculator tasks completed during CodSoft
+        Internship.
+      </p>
+      <button onclick="document.getElementById('portfolio').scrollIntoView()">
+        Start Exploring
+      </button>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="card">
+      <h2>Portfolio Project</h2>
+      <p>A personal portfolio showcasing my skills, projects, and resume.</p>
+      <iframe src="../Portfolio/index.html" width="100%" height="400"></iframe>
+      <button onclick="openLarge('../Portfolio/index.html')">Enlarge</button>
+    </section>
+
+    <!-- Calculator Section -->
+    <section id="calculator" class="card">
+      <h2>Calculator Project</h2>
+      <p>A simple calculator built with HTML, CSS, and JavaScript.</p>
+      <iframe src="../Calculator/index.html" width="100%" height="400"></iframe>
+      <button onclick="openLarge('../Calculator/index.html')">Enlarge</button>
+    </section>
+
+    <!-- Contact Footer -->
+    <footer id="contact">
+      <p>Email: pritamroy5460@gmail.com</p>
+      <p>Phone: 7779936569</p>
+      <p>&copy; 2026 Pritam</p>
+    </footer>
+
+    <!-- Enlarge Button Script -->
+    <script>
+      function openLarge(url) {
+        window.open(
+          url,
+          "_blank",
+          "width=1000,height=800,scrollbars=yes,resizable=yes",
+        );
+      }
+    </script>
+  </body>
+</html>
